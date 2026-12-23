@@ -1,0 +1,9 @@
+Lean toolchain: leanprover/lean4:v4.33.1
+
+'Erdos992.berkes_philipp_discrepancy_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_log_smallO_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_log_smallO_ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_log_smallO_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_iterated_log_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_iterated_log_ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos992.erdos_992_disproved_iterated_log_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

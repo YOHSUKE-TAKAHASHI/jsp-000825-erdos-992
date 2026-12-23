@@ -1,0 +1,16 @@
+name = "erdos992"
+version = "0.1.0"
+defaultTargets = ["Erdos992"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Erdos992"
